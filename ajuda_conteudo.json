@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-07-29",
+  "atualizado_em": "2026-12-20",
   "colecoes": [
     {
       "id": "primeiros_passos",
@@ -60,6 +60,13 @@
           "corpo": "Alguns arquivos trazem informação de um funcionário só; outros trazem uma lista inteira, de vários funcionários de uma vez (por exemplo, um relatório mensal de toda a empresa). O programa identifica isso sozinho e organiza diferente:\n- Um funcionário: o PDF vai direto pra pasta daquela pessoa.\n- Vários funcionários: o programa separa automaticamente cada um na pasta certa, sem você precisar dividir o arquivo manualmente antes.",
           "imagem": "C02_03_Arquivo_Com_Um_ou_Mais_Funcionarios.png",
           "icone": "👥"
+        },
+        {
+          "id": "ajuste_txt_contrib",
+          "titulo": "Ajuste TXT-Contrib. (SPED Contribuições)",
+          "corpo": "O menu Ajuste TXT-Contrib. completa o cadastro de participantes (registro 0150) do TXT da EFD-Contribuições com os dados das suas notas fiscais eletrônicas (XML de NF-e, NFC-e e NFS-e). O uso mais comum é preencher o código do município (COD_MUN), que muitos sistemas deixam em branco.\n- Você escolhe o TXT do SPED e adiciona as pastas com os XML das notas (pode ser mais de uma; subpastas e arquivos .zip também são lidos).\n- O programa só preenche campo vazio, e só quando o valor é o mesmo em todas as notas daquele CNPJ/CPF.\n- Ao lado do TXT original ficam dois arquivos: NOME_corrigido.txt (para importar no PVA) e o relatório do que foi preenchido e do que ficou pendente. O arquivo original nunca é alterado.\n\nA validação final é sempre a do PVA: importe o _corrigido.txt no PVA antes de transmitir. O relatório traz nomes e documentos completos, então guarde-o em pasta com acesso restrito.",
+          "imagem": "C02_04_Ajuste_TXT_Contrib.png",
+          "icone": "🧾"
         }
       ],
       "icone": "📄"
